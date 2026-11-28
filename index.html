@@ -86,6 +86,13 @@
 
   .quote{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:24px 28px;font-size:18px;max-width:62ch}
   .quote .who{font-family:var(--font-mono);font-size:13px;color:var(--accent-ink);margin-top:10px}
+  .tst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  @media(max-width:760px){.tst-grid{grid-template-columns:1fr}}
+  .tst{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:12px}
+  .tst-badge{font-family:var(--font-mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--rev);border:1px solid var(--rev);border-radius:4px;padding:2px 8px;align-self:flex-start}
+  .tst-stars{color:var(--accent-ink);font-size:16px;letter-spacing:2px}
+  .tst p{font-size:15px;color:var(--ink)}
+  .tst .tst-who{font-family:var(--font-mono);font-size:12px;color:var(--muted)}
 
   .finance{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
   @media(max-width:760px){.finance{grid-template-columns:1fr}}
@@ -331,6 +338,36 @@
         <p>Le SAV est local, en Guadeloupe. Le produit est conçu pour être réparé au tournevis, avec le
         meilleur indice de réparabilité de sa catégorie. Pas de retour usine.</p>
       </details>
+    </div>
+  </section>
+
+  <section class="sections">
+    <h2>Ce que disent les clients</h2>
+    <p class="lede">Avis d'exemple, écrits pour montrer la forme. Ils seront remplacés par de vrais
+    avis de clients de Bob Caraïbes.</p>
+    <div class="tst-grid">
+      <div class="tst">
+        <span class="tst-badge">Exemple</span>
+        <span class="tst-stars">★★★★★</span>
+        <p>« Avant, quand l'eau était coupée, je lavais dans une bassine avec un bidon. Maintenant je
+        remplis le réservoir et je lance : 1,5 litre, c'est tout. Depuis les tours d'eau au Gosier,
+        c'est la machine qui travaille, pas moi. »</p>
+        <span class="tst-who">Marie, Le Gosier · foyer de 3, tour d'eau</span>
+      </div>
+      <div class="tst">
+        <span class="tst-badge">Exemple</span>
+        <span class="tst-stars">★★★★★</span>
+        <p>« Entre deux voyageurs, je n'ai plus à relaver. Vingt minutes en express et c'est propre
+        avant l'arrivée du suivant. La machine s'est remboursée en une semaine de haute saison. »</p>
+        <span class="tst-who">Hôte d'une location, Saint-François · 2 logements</span>
+      </div>
+      <div class="tst">
+        <span class="tst-badge">Exemple</span>
+        <span class="tst-stars">★★★★☆</span>
+        <p>« Mon studio n'avait pas de raccordement, je pensais que le lave-vaisselle, ce n'était pas
+        pour moi. 34 cm, posé sur le plan de travail, et plus jamais une assiette à la main. »</p>
+        <span class="tst-who">Julien, Pointe-à-Pitre · studio sans plomberie</span>
+      </div>
     </div>
   </section>
 

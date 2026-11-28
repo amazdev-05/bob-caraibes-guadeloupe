@@ -4,257 +4,315 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow">
-<meta name="description" content="Bob Caraïbes, le mini lave-vaisselle qui lave sans eau courante. 1,5 L par cycle, fabriqué en France, SAV au Gosier. Moins de 68 € par mois.">
-<title>Bob Caraïbes — le lave-vaisselle qui marche quand l'eau est coupée</title>
+<meta name="description" content="Bob Caraïbes, le mini lave-vaisselle qui lave sans eau courante. À partir de 67,90 € par mois. Fabriqué en France, SAV au Gosier, Guadeloupe.">
+<title>Bob Caraïbes — 67,90 € par mois, la vaisselle sans l'eau courante</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
-    --paper:#f7f8f6; --card:#ffffff; --ink:#14201d; --muted:#59655f; --line:#dce1dd;
-    --accent:#0f7a7d; --accent-ink:#0b5c5f; --accent-soft:#e3f0f0;
-    --rev:#c2442a; --rev-soft:#f6e6e0;
-    --font-display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
-    --font-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-    --font-mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+    --paper:#ffffff; --soft:#f7f5f0; --line:#e8e4dc;
+    --ink:#12100e; --muted:#5d625c;
+    --accent:#ee4a1f; --accent-ink:#bd3510; --accent-soft:#fdeee6;
+    --sea:#0f6b6e; --sea-soft:#e6f1f0;
+    --bad:#c2442a; --bad-soft:#f9ebe6;
+    --font:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;
+    --radius:20px;
+    --shadow:0 12px 32px rgba(18,16,14,.08);
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
-  body{font-family:var(--font-body);color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+  body{font-family:var(--font);color:var(--ink);background:var(--paper);line-height:1.55;-webkit-font-smoothing:antialiased}
+  ::selection{background:var(--accent-soft);color:var(--ink)}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
   a{color:inherit;text-decoration:none}
   img{display:block;max-width:100%}
+  .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
 
-  .bandeau{background:var(--ink);color:#e8ece9;font-family:var(--font-mono);font-size:12px;letter-spacing:.02em;text-align:center;padding:8px 16px}
-  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  .bandeau{background:var(--ink);color:#e9e5df;font-size:12.5px;text-align:center;padding:8px 16px;letter-spacing:.01em}
+  .head{display:flex;align-items:baseline;justify-content:space-between;padding:18px 0}
+  .brand{font-size:25px;font-weight:800;letter-spacing:-.01em}
+  .brand i{font-style:normal;color:var(--accent)}
+  .tag{font-size:12.5px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 
-  header{border-bottom:1px solid var(--line)}
-  .head{display:flex;align-items:baseline;justify-content:space-between;padding:20px 0}
-  .brand{font-family:var(--font-display);font-size:24px;font-weight:700;letter-spacing:.01em}
-  .brand .dot{color:var(--accent)}
-  .tag{font-family:var(--font-mono);font-size:12px;color:var(--muted);letter-spacing:.04em;text-transform:uppercase}
+  .hero{padding:20px 0 8px}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
+  @media(max-width:820px){.hero-grid{display:flex;flex-direction:column;gap:18px}}
+  .hero h1{font-size:clamp(34px,7.6vw,62px);line-height:1.0;font-weight:800;letter-spacing:-.025em;max-width:14ch}
+  .hero .sub{font-size:18px;color:var(--muted);max-width:46ch;margin:14px 0 0}
+  .hero-visual img{border-radius:var(--radius);box-shadow:var(--shadow)}
 
-  .hero{padding:64px 0 40px}
-  .hero h1{font-family:var(--font-display);font-size:clamp(34px,7.5vw,72px);line-height:.98;font-weight:700;letter-spacing:-.01em;max-width:15ch}
-  .hero .sub{font-size:19px;color:var(--muted);max-width:52ch;margin:20px 0 28px}
-  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;grid-template-areas:"copy visual" "offer visual";gap:8px 40px;align-items:center}
-  .hero-copy{grid-area:copy}.hero-visual{grid-area:visual}.hero-offer{grid-area:offer}
-  .rare{font-family:var(--font-mono);font-size:13px;color:var(--rev);margin:-6px 0 16px}
-  .note{font-family:var(--font-mono);font-size:12.5px;color:var(--muted);margin-top:10px}
-  @media(max-width:760px){
-    .hero-grid{display:flex;flex-direction:column;gap:20px}
-    .hero{padding:36px 0 28px}
-    .hero .sub{margin:14px 0 0;font-size:17px}
-  }
-  .stickybar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--ink);color:#fff;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;padding-bottom:calc(10px + env(safe-area-inset-bottom));box-shadow:0 -2px 12px rgba(0,0,0,.18)}
-  .stickybar .sp{font-family:var(--font-mono);font-size:11.5px;color:#cfd8d3;line-height:1.3}
-  .stickybar .sp b{display:block;font-family:var(--font-display);font-size:20px;color:#fff;font-weight:700}
-  .stickybar .btn{padding:10px 20px;font-size:17px;white-space:nowrap}
-  @media(max-width:760px){.stickybar{display:flex}body{padding-bottom:76px}}
+  .mois{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:20px 0 2px}
+  .mois .big{font-size:clamp(56px,15vw,88px);font-weight:800;letter-spacing:-.03em;line-height:.9;color:var(--ink)}
+  .mois .per{font-size:clamp(18px,4vw,24px);font-weight:700;color:var(--accent-ink)}
+  .comptant{font-size:15px;color:var(--muted);margin:6px 0 14px}
+  .comptant b{color:var(--ink);font-weight:600}
 
-  .price-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:16px;margin-bottom:24px}
-  .price{font-family:var(--font-display);font-size:44px;font-weight:700;line-height:1}
-  .price-mois{font-family:var(--font-mono);font-size:15px;color:var(--accent-ink);background:var(--accent-soft);padding:6px 12px;border-radius:4px}
-  .trust{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--muted)}
-  .trust b{color:var(--ink);font-weight:500}
-  .cmp{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
-  .cmp th,.cmp td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top}
-  .cmp th{font-family:var(--font-mono);font-size:12px;color:var(--muted);letter-spacing:.03em;text-transform:uppercase;background:var(--card)}
-  .cmp td:first-child{font-weight:600}
-  .cmp .win{color:var(--accent-ink);font-weight:600}
-  .cmp .lose{color:var(--rev)}
+  .rare{display:block;width:fit-content;font-size:14px;font-weight:600;color:var(--accent-ink);background:var(--accent-soft);border-radius:999px;padding:6px 14px;margin:0 0 16px}
 
-  .btn{display:inline-block;background:var(--accent);color:#fff;font-family:var(--font-display);font-size:20px;font-weight:600;letter-spacing:.01em;padding:14px 28px;border-radius:6px;border:none;cursor:pointer;transition:background .15s}
-  .btn:hover{background:var(--accent-ink)}
-  .btn.ghost{background:transparent;color:var(--accent-ink);border:1px solid var(--accent)}
-  .btn.ghost:hover{background:var(--accent-soft)}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:#fff;font-size:19px;font-weight:700;letter-spacing:-.01em;padding:16px 30px;border-radius:999px;border:none;cursor:pointer;transition:transform .15s ease, background .15s ease;box-shadow:0 8px 20px rgba(238,74,31,.28)}
+  .btn:hover{background:var(--accent-ink);transform:translateY(-1px)}
+  .btn svg{flex:none}
 
-  .sections h2{font-family:var(--font-display);font-size:clamp(30px,4.5vw,44px);line-height:1.02;font-weight:700;letter-spacing:-.01em;margin-bottom:20px}
-  .sections .lede{font-size:17px;color:var(--muted);max-width:60ch;margin-bottom:32px}
-  section{padding:56px 0;border-top:1px solid var(--line)}
+  .trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+  .trust span{font-size:13px;font-weight:600;color:var(--ink);background:var(--soft);border-radius:999px;padding:6px 13px}
 
-  .situations{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  @media(max-width:760px){.situations{grid-template-columns:1fr}}
-  .sit{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:12px}
-  .sit .k{font-family:var(--font-mono);font-size:12px;color:var(--accent-ink);letter-spacing:.04em;text-transform:uppercase}
-  .sit h3{font-family:var(--font-display);font-size:24px;font-weight:600;line-height:1.05}
-  .sit p{font-size:15px;color:var(--muted)}
-  .sit a{margin-top:auto;color:var(--accent-ink);font-weight:600;font-size:15px}
+  .coloris{margin-top:22px}
+  .dots{display:flex;gap:8px;flex-wrap:wrap}
+  .dot{width:26px;height:26px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 0 1.5px var(--line)}
+  .coloris p{font-size:13.5px;color:var(--muted);margin-top:8px}
+  .coloris b{color:var(--ink);font-weight:600}
 
-  .specs{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden}
-  @media(max-width:760px){.specs{grid-template-columns:repeat(2,1fr)}}
-  .spec{background:var(--card);padding:20px}
-  .spec .v{font-family:var(--font-display);font-size:30px;font-weight:700;color:var(--accent-ink);line-height:1}
-  .spec .l{font-family:var(--font-mono);font-size:12px;color:var(--muted);margin-top:6px;letter-spacing:.02em}
+  .routes{background:var(--soft);border-radius:var(--radius);margin:28px 0 0;padding:8px}
+  .route{display:flex;align-items:center;gap:16px;padding:18px;border-bottom:1.5px solid var(--line)}
+  .route:last-child{border-bottom:none}
+  .route .t{flex:1}
+  .route h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
+  .route p{font-size:14.5px;color:var(--muted);margin-top:2px}
+  .route svg{flex:none;color:var(--accent)}
+  @media(max-width:600px){.route{gap:10px;padding:15px 12px}.route p{display:none}}
 
-  .two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+  section{padding:60px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(28px,5.4vw,42px);line-height:1.02;font-weight:800;letter-spacing:-.02em;max-width:22ch}
+  .lede{font-size:17.5px;color:var(--muted);max-width:60ch;margin:12px 0 28px}
+
+  .band{background:var(--soft);border-radius:var(--radius);padding:26px;margin-top:20px}
+  .band.sea{background:var(--sea-soft)}
+  .band p.big{font-size:19px;max-width:58ch;margin-top:14px}
+  .chiffre{display:inline-flex;align-items:baseline;gap:6px;margin:0 22px 6px 0}
+  .chiffre b{font-size:34px;font-weight:800;letter-spacing:-.02em;color:var(--accent-ink)}
+  .chiffre span{font-size:14px;font-weight:600;color:var(--muted)}
+
+  .specs{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media(max-width:820px){.specs{grid-template-columns:repeat(2,1fr)}}
+  .spec{background:var(--soft);border-radius:16px;padding:20px 18px}
+  .spec b{display:block;font-size:29px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+  .spec span{font-size:13.5px;font-weight:500;color:var(--muted)}
+
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
   @media(max-width:760px){.two{grid-template-columns:1fr}}
-  .col{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:28px}
-  .col h3{font-family:var(--font-display);font-size:24px;font-weight:600;margin-bottom:14px}
+  .col{border-radius:var(--radius);padding:26px}
+  .col.yes{background:var(--sea-soft)}
+  .col.no{background:var(--bad-soft)}
+  .col h3{font-size:20px;font-weight:700;margin-bottom:12px}
   .col ul{list-style:none;display:flex;flex-direction:column;gap:10px}
-  .col li{font-size:15px;padding-left:22px;position:relative}
-  .col li::before{content:"—";position:absolute;left:0;color:var(--muted)}
-  .col.yes li::before{content:"✓";color:var(--accent);font-weight:600}
-  .col.no li::before{content:"✕";color:var(--rev)}
+  .col li{display:flex;gap:10px;font-size:15px;align-items:flex-start}
+  .col li svg{flex:none;margin-top:2px}
+  .col.yes li svg{color:var(--sea)}
+  .col.no li svg{color:var(--bad)}
 
-  .quote{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 8px 8px 0;padding:24px 28px;font-size:18px;max-width:62ch}
-  .quote .who{font-family:var(--font-mono);font-size:13px;color:var(--accent-ink);margin-top:10px}
+  .cmp{width:100%;border-collapse:separate;border-spacing:0;font-size:14.5px;background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+  .cmp th,.cmp td{padding:13px 15px;text-align:left;border-bottom:1px solid var(--line)}
+  .cmp th{font-size:12.5px;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--muted);background:var(--soft)}
+  .cmp td:first-child{font-weight:600}
+  .cmp .win{color:var(--accent-ink);font-weight:700}
+  .cmp .lose{color:var(--bad)}
+  .cmp tr:last-child td{border-bottom:none}
+  @media(max-width:600px){.cmp{font-size:13px}.cmp th,.cmp td{padding:10px 9px}}
+
+  .plain{max-width:64ch;font-size:17px}
+  .plain b{font-weight:700}
+
+  .finance{display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center}
+  @media(max-width:820px){.finance{grid-template-columns:1fr}}
+  .sim{background:var(--soft);border-radius:var(--radius);padding:28px}
+  .sim .montant{font-size:56px;font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--ink)}
+  .sim .montant small{font-size:19px;font-weight:700;color:var(--accent-ink);letter-spacing:0}
+  .toggles{display:flex;gap:8px;margin-top:18px;flex-wrap:wrap}
+  .toggle{font-family:var(--font);font-size:14.5px;font-weight:600;padding:9px 18px;border:1.5px solid var(--line);border-radius:999px;background:#fff;cursor:pointer;color:var(--muted);transition:all .15s ease}
+  .toggle.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .sim .detail{margin-top:14px;font-size:13px;color:var(--muted)}
+
   .tst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-  @media(max-width:760px){.tst-grid{grid-template-columns:1fr}}
-  .tst{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:24px;display:flex;flex-direction:column;gap:12px}
-  .tst-badge{font-family:var(--font-mono);font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:var(--rev);border:1px solid var(--rev);border-radius:4px;padding:2px 8px;align-self:flex-start}
-  .tst-stars{color:var(--accent-ink);font-size:16px;letter-spacing:2px}
-  .tst p{font-size:15px;color:var(--ink)}
-  .tst .tst-who{font-family:var(--font-mono);font-size:12px;color:var(--muted)}
+  @media(max-width:820px){.tst-grid{grid-template-columns:1fr}}
+  .tst{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);padding:24px;display:flex;flex-direction:column;gap:10px}
+  .tst-badge{align-self:flex-start;font-size:11.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--bad);border:1.5px solid var(--bad);border-radius:999px;padding:3px 11px}
+  .tst-stars{color:#e8940a;font-size:15px;letter-spacing:2px}
+  .tst p{font-size:15px}
+  .tst .tst-who{font-size:13px;font-weight:600;color:var(--muted)}
 
-  .finance{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center}
-  @media(max-width:760px){.finance{grid-template-columns:1fr}}
-  .sim{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:28px}
-  .sim .big{font-family:var(--font-display);font-size:52px;font-weight:700;color:var(--accent-ink);line-height:1}
-  .sim .big small{font-size:20px;font-weight:600}
-  .toggles{display:flex;gap:8px;margin-top:16px;flex-wrap:wrap}
-  .toggle{font-family:var(--font-mono);font-size:14px;padding:8px 16px;border:1px solid var(--line);border-radius:20px;background:transparent;cursor:pointer;color:var(--muted)}
-  .toggle.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq details:first-child{border-top:1px solid var(--line)}
+  .faq summary{cursor:pointer;font-size:18px;font-weight:700;padding:19px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary .pm{flex:none;width:26px;height:26px;border-radius:50%;background:var(--soft);display:grid;place-items:center;color:var(--accent-ink);font-weight:700;font-size:17px}
+  .faq details[open] .pm{background:var(--accent);color:#fff}
+  .faq p{padding:0 0 20px;color:var(--muted);max-width:66ch;font-size:15.5px}
 
-  .faq{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
-  details{border-bottom:1px solid var(--line)}
-  details summary{cursor:pointer;font-family:var(--font-display);font-size:22px;font-weight:600;padding:20px 0;list-style:none;display:flex;justify-content:space-between;align-items:center}
-  details summary::after{content:"+";font-family:var(--font-mono);font-size:22px;color:var(--accent)}
-  details[open] summary::after{content:"−"}
-  details p{padding:0 0 20px;color:var(--muted);max-width:66ch;font-size:16px}
+  .final{background:var(--ink);color:#fff;border-radius:28px;padding:56px 28px;margin:56px 0 40px;text-align:center}
+  .final h2{color:#fff;margin:0 auto}
+  .final .sub{color:#c9c4bc;max-width:44ch;margin:12px auto 26px;font-size:17px}
+  .final .btn{box-shadow:none}
+  .final .fine{font-size:13px;color:#8f8b84;margin-top:18px}
 
-  .final{text-align:center;padding:72px 0;background:var(--ink);color:#eef2ef;border-radius:12px;margin:56px 0}
-  .final h2{color:#fff}
-  .final .sub{color:#b9c3be;max-width:48ch;margin:12px auto 28px}
-  .final .btn{background:#fff;color:var(--ink)}
-  .final .btn:hover{background:var(--accent-soft)}
-
-  footer{border-top:1px solid var(--line);padding:32px 0 48px;font-family:var(--font-mono);font-size:12px;color:var(--muted);line-height:1.8}
+  footer{border-top:1px solid var(--line);padding:30px 0 60px;font-size:13px;color:var(--muted);line-height:1.8}
   footer .cols{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
   @media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+
+  .stickybar{display:none;position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--ink);color:#fff;align-items:center;justify-content:space-between;gap:12px;padding:10px 16px;padding-bottom:calc(10px + env(safe-area-inset-bottom));box-shadow:0 -4px 24px rgba(18,16,14,.25)}
+  .stickybar .sp{font-size:11.5px;color:#cdc8c0;line-height:1.25}
+  .stickybar .sp b{display:block;font-size:21px;font-weight:800;color:#fff;letter-spacing:-.02em}
+  .stickybar .btn{padding:11px 22px;font-size:16px;box-shadow:none}
+  @media(max-width:820px){.stickybar{display:flex}body{padding-bottom:74px}}
+
+  @media(prefers-reduced-motion:no-preference){
+    .hero-offer{animation:rise .7s cubic-bezier(.19,1,.22,1) both}
+    @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  }
 </style>
 </head>
 <body>
 
 <div class="bandeau">Maquette proposée par Synergy-BIM · non publiée · page de démonstration</div>
 
-<header>
-  <div class="wrap head">
-    <div class="brand">Bob<span class="dot">.</span> Caraïbes</div>
-    <div class="tag">Lave-vaisselle éco-compact · Guadeloupe</div>
+<div class="wrap">
+  <div class="head">
+    <div class="brand">Bob<i>.</i> Caraïbes</div>
+    <div class="tag">Lave-vaisselle · Guadeloupe</div>
   </div>
-</header>
+</div>
 
 <div class="wrap">
-
   <div class="hero">
     <div class="hero-grid">
+      <div class="hero-visual">
+        <img src="img/bob-hero.jpg" alt="Bob, le mini lave-vaisselle blanc et bleu glacier, posé sur un plan de travail" loading="eager">
+      </div>
       <div class="hero-copy">
         <h1>L'eau est coupée. La vaisselle, elle, n'a pas à l'être.</h1>
-        <p class="sub">Bob Caraïbes, le mini lave-vaisselle qui lave avec 1,5 litre d'eau, sans aucune
-        arrivée d'eau obligatoire. Fabriqué en France, réparé au Gosier.</p>
-      </div>
-      <div class="hero-visual">
-        <img src="img/bob-hero.jpg" alt="Bob, le mini lave-vaisselle éco-compact, posé sur un plan de travail" loading="eager">
-      </div>
-      <div class="hero-offer">
-        <div class="price-row">
-          <span class="price">679&nbsp;€</span>
-          <span class="price-mois">moins de 68 € / mois</span>
+        <p class="sub">Le lave-vaisselle qui lave avec 1,5 litre d'eau, sans aucune arrivée d'eau.
+        Fabriqué en France. Réparé au Gosier.</p>
+        <div class="hero-offer">
+          <div class="mois"><span class="big">67,90&nbsp;€</span><span class="per">par mois</span></div>
+          <p class="comptant">ou <b>679&nbsp;€ comptant</b> · paiement en 10 fois · garantie 2 ans</p>
+          <span class="rare">Série limitée : 197 unités pour la Guadeloupe</span>
+          <a class="btn" href="https://wa.me/590690130260?text=Bonjour%2C%20je%20veux%20commander%20un%20Bob%20Cara%C3%AFbes.">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-2.9.8.8-2.8-.2-.3A8 8 0 0 1 12 4Zm-3.1 4.2c-.2 0-.5 0-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.2.2 1.9 3 4.6 4.1 2.2.9 2.7.7 3.2.7.5-.1 1.6-.7 1.8-1.3.2-.7.2-1.2.2-1.3-.1-.2-.3-.2-.6-.4l-2-1c-.3-.1-.5-.2-.7.1l-1 1.2c-.2.2-.4.2-.6.1a6.6 6.6 0 0 1-3.3-2.9c-.2-.4 0-.5.2-.7l.5-.6c.1-.2.1-.4 0-.6L9 9c-.2-.5-.4-.6-.6-.6l-.5-.2Z"/></svg>
+            Commander mon Bob
+          </a>
+          <div class="trust">
+            <span>Réparabilité 9,3/10</span>
+            <span>Fabriqué en France</span>
+            <span>SAV au Gosier</span>
+            <span>Sans installation</span>
+          </div>
+          <div class="coloris">
+            <div class="dots">
+              <span class="dot" style="background:#e3342b"></span>
+              <span class="dot" style="background:#f2c31c"></span>
+              <span class="dot" style="background:#7cc7e8"></span>
+              <span class="dot" style="background:#7fbf6a"></span>
+              <span class="dot" style="background:#f3b8c6"></span>
+              <span class="dot" style="background:#23211f"></span>
+              <span class="dot" style="background:#f2f0ec"></span>
+              <span class="dot" style="background:#c9a34e"></span>
+            </div>
+            <p>Des portes de toutes les couleurs, pour <b>relever votre intérieur</b>. Coloris selon
+            arrivage : demandez le vôtre.</p>
+          </div>
         </div>
-        <p class="rare">Série limitée : 197 unités pour la Guadeloupe</p>
-        <a class="btn" href="https://wa.me/590690130260?text=Bonjour%2C%20je%20veux%20commander%20un%20Bob%20Cara%C3%AFbes.">Commander mon Bob</a>
-        <p class="note">Par WhatsApp, réponse rapide. Paiement en plusieurs fois possible.</p>
-        <div class="trust">
-          <span>Réparabilité <b>9,3/10</b></span>
-          <span>Fabriqué <b>en France</b></span>
-          <span>SAV <b>au Gosier</b></span>
-          <span>Garantie <b>2 ans</b></span>
-        </div>
+      </div>
+    </div>
+    <div class="routes">
+      <a class="route" href="#eau">
+        <div class="t"><h3>L'eau est coupée chez moi</h3><p>Un bidon de 20 litres vaut une semaine de vaisselle, pas une bassine.</p></div>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="route" href="#hotes">
+        <div class="t"><h3>Je loue un logement</h3><p>5,5 nuits de location au Gosier remboursent la machine. Et la note monte.</p></div>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a class="route" href="#plomberie">
+        <div class="t"><h3>Mon logement n'a pas de raccordement</h3><p>34 cm de large, un réservoir de 3,9 L, zéro plomberie à percer.</p></div>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</div>
+
+<section id="eau">
+  <div class="wrap">
+    <h2>Quarante pour cent de la Guadeloupe vit en tour d'eau.</h2>
+    <p class="lede">Vous avez un bidon, pas une pression d'eau. Bob, lui, n'a jamais eu besoin de
+    pression : il tient dans un réservoir ce qu'un lavage à la main gaspille dans une bassine.</p>
+    <div class="band sea">
+      <div>
+        <span class="chiffre"><b>1,5 L</b><span>d'eau par cycle</span></span>
+        <span class="chiffre"><b>20 min</b><span>cycle express</span></span>
+        <span class="chiffre"><b>5×</b><span>moins d'eau qu'à la main</span></span>
+      </div>
+      <p class="big">Un bidon de 20 litres, c'est une semaine de vaisselle au lieu d'une soirée
+      penchée sur l'évier.</p>
+    </div>
+  </div>
+</section>
+
+<section id="hotes">
+  <div class="wrap">
+    <h2>Entre deux voyageurs, la vaisselle n'attend pas.</h2>
+    <p class="lede">Un cycle express de 20 minutes et la vaisselle est propre avant l'arrivée du
+    suivant. Dans un studio sans plomberie, Bob est la seule machine qui se pose sans travaux.</p>
+    <div class="band">
+      <div>
+        <span class="chiffre"><b>5,5</b><span>nuits au Gosier remboursent la machine</span></span>
+        <span class="chiffre"><b>4,2</b><span>nuits à Saint-François</span></span>
+        <span class="chiffre"><b>3</b><span>logements, 3 machines : prix de gros à demander</span></span>
       </div>
     </div>
   </div>
+</section>
 
-  <section class="sections">
-    <h2>Reconnaissez votre situation</h2>
-    <p class="lede">Trois raisons d'acheter Bob en Guadeloupe. Retrouvez la vôtre, le reste de la page
-    est écrit pour elle.</p>
-    <div class="situations">
-      <div class="sit">
-        <span class="k">Situation 1</span>
-        <h3>L'eau est coupée chez moi</h3>
-        <p>Vous avez un bidon, pas une bassine. Bob lave trois couverts avec 1,5 litre, sans aucune
-        pression d'eau. Un bidon de 20 litres, c'est une semaine de vaisselle.</p>
-        <a href="#eau">Voir comment</a>
-      </div>
-      <div class="sit">
-        <span class="k">Situation 2</span>
-        <h3>Je loue un logement</h3>
-        <p>Une vaisselle impeccable entre deux voyageurs, en 20 minutes. Au Gosier, 5,5 nuits de
-        location remboursent la machine. Et une note propre, c'est du chiffre.</p>
-        <a href="#hotes">Voir comment</a>
-      </div>
-      <div class="sit">
-        <span class="k">Situation 3</span>
-        <h3>Mon logement n'a pas de raccordement</h3>
-        <p>34 cm de large, un réservoir de 3,9 L, zéro plomberie à percer. Il se pose sur le plan de
-        travail, à côté de l'évier.</p>
-        <a href="#plomberie">Voir comment</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="sections" id="eau">
-    <h2>Ce que Bob fait, en chiffres</h2>
-    <p class="lede">Pas d'adjectifs. Les chiffres, tels qu'ils sont.</p>
+<section id="plomberie">
+  <div class="wrap">
+    <h2>Aucun raccordement. Aucun trou dans le plan de travail.</h2>
+    <p class="lede">Bob se remplit par l'avant, en quelques secondes. Une évacuation suffit. Il se
+    pose à côté de l'évier, ou sous lui, et déménage avec vous.</p>
     <div class="specs">
-      <div class="spec"><div class="v">34 cm</div><div class="l">de large</div></div>
-      <div class="spec"><div class="v">3,9 L</div><div class="l">réservoir intégré</div></div>
-      <div class="spec"><div class="v">20 min</div><div class="l">cycle express, hors séchage</div></div>
-      <div class="spec"><div class="v">1,5 L</div><div class="l">d'eau par cycle</div></div>
-      <div class="spec"><div class="v">3 couverts</div><div class="l">1 à 3 personnes</div></div>
-      <div class="spec"><div class="v">29 cm</div><div class="l">assiettes acceptées</div></div>
-      <div class="spec"><div class="v">9,3 / 10</div><div class="l">indice de réparabilité</div></div>
-      <div class="spec"><div class="v">France</div><div class="l">fabriqué en Vendée</div></div>
+      <div class="spec"><b>34 cm</b><span>de large, sur le plan</span></div>
+      <div class="spec"><b>3,9 L</b><span>réservoir intégré</span></div>
+      <div class="spec"><b>3 couverts</b><span>1 à 3 personnes</span></div>
+      <div class="spec"><b>29 cm</b><span>assiettes acceptées</span></div>
     </div>
-    <p style="margin-top:20px;max-width:60ch" class="lede">Aucune arrivée d'eau obligatoire : le réservoir se
-    remplit par l'avant, en quelques secondes. Une évacuation suffit. Bob se pose sur le plan de
-    travail, à côté de l'évier.</p>
-    <img src="img/bob-dimensions.jpg" alt="Dimensions de Bob : 34 cm de large, 49 cm de haut, 49 cm de profondeur" style="margin-top:24px;border:1px solid var(--line);border-radius:8px">
-  </section>
+    <img src="img/bob-dimensions.jpg" alt="Dimensions de Bob : 34 cm de large, 49 cm de haut, 49 cm de profondeur" style="margin-top:20px;border-radius:var(--radius);box-shadow:var(--shadow)">
+  </div>
+</section>
 
-  <section class="sections" id="plomberie">
+<section>
+  <div class="wrap">
     <h2>Pour qui c'est. Pour qui ce n'est pas.</h2>
-    <p class="lede">On vous le dit franchement, parce que c'est comme ça qu'on garde votre confiance.</p>
+    <p class="lede">On vous le dit franchement, parce que c'est comme ça qu'on garde votre
+    confiance.</p>
     <div class="two">
       <div class="col yes">
         <h3>Bob, c'est pour vous si</h3>
         <ul>
-          <li>votre logement est en tour d'eau, ou l'eau arrive trop faible pour un lave-vaisselle classique</li>
-          <li>vous n'avez ni la plomberie, ni les 60 cm de large pour un grand modèle</li>
-          <li>vous louez un studio ou une location saisonnière sans équipement</li>
-          <li>vous êtes une ou deux, trois personnes au quotidien</li>
-          <li>vous voulez un produit réparable, qui ne part pas en retour usine</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5l4 4L15 4"/></svg><span>votre logement est en tour d'eau, ou la pression est trop faible pour un classique</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5l4 4L15 4"/></svg><span>vous n'avez ni la plomberie, ni les 60 cm d'un grand modèle</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5l4 4L15 4"/></svg><span>vous louez un studio ou une location saisonnière</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9.5l4 4L15 4"/></svg><span>vous voulez un produit réparable qui ne part pas en retour usine</span></li>
         </ul>
       </div>
       <div class="col no">
         <h3>Bob, ce n'est pas pour vous si</h3>
         <ul>
-          <li>vous êtes six à table tous les soirs</li>
-          <li>vous avez la place et l'eau courante : un grand lave-vaisselle à 370 € est plus rationnel</li>
-          <li>vous cherchez le prix le plus bas du marché, sans le service à côté</li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14"/></svg><span>vous êtes six à table tous les soirs</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14"/></svg><span>vous avez la place et l'eau courante : un grand lave-vaisselle à 370 € est plus rationnel</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14"/></svg><span>vous cherchez le prix le plus bas du marché, sans le service à côté</span></li>
         </ul>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sections">
+<section>
+  <div class="wrap">
     <h2>Le comparatif, honnêtement</h2>
     <p class="lede">Trois façons d'avoir une vaisselle propre. Où Bob se place vraiment, sans vous
     mentir sur les deux autres.</p>
     <table class="cmp">
       <thead><tr><th></th><th>Bob Caraïbes</th><th>Grand lave-vaisselle</th><th>Mini pas cher en ligne</th></tr></thead>
       <tbody>
-        <tr><td>Prix</td><td>679 €, ou 68 €/mois</td><td>370 à 550 €</td><td>200 à 440 €</td></tr>
+        <tr><td>Prix</td><td>679 €, ou 67,90 €/mois</td><td>370 à 550 €</td><td>200 à 440 €</td></tr>
         <tr><td>Arrivée d'eau</td><td class="win">non nécessaire</td><td class="lose">obligatoire</td><td>non nécessaire</td></tr>
         <tr><td>Place</td><td class="win">34 cm, sur le plan</td><td class="lose">60 cm, au sol</td><td>42 cm, sur le plan</td></tr>
         <tr><td>Eau par cycle</td><td class="win">1,5 L</td><td>9 à 12 L</td><td>5 L</td></tr>
@@ -264,100 +322,57 @@
         <tr><td>Fabrication</td><td class="win">en France</td><td>souvent hors Europe</td><td>Chine</td></tr>
       </tbody>
     </table>
-    <p class="lede" style="margin-top:18px">La conclusion est celle de toute la page : si vous avez la
-    plomberie et 60 cm, le grand modèle est plus rationnel. Si vous ne les avez pas, Bob est le seul
-    qui tienne sur votre plan de travail, sans eau courante, avec un SAV sur l'île.</p>
-  </section>
+  </div>
+</section>
 
-  <section class="sections">
+<section>
+  <div class="wrap">
     <h2>Pourquoi c'est plus cher qu'en métropole</h2>
     <p class="lede">Oui, Bob se trouve moins cher en ligne. On ne le cache pas, on vous dit ce que
     vous achetez en plus ici.</p>
-    <div class="quote">
-      Ici, c'est plus cher qu'en métropole, et voilà pourquoi : le produit est déjà sur l'île, la
-      garantie est portée par une société guadeloupéenne, le SAV se fait au Gosier sans retour usine,
-      et il n'y a ni surprise de douane ni trois semaines d'attente.
-      <div class="who">Celui qui préfère l'acheter en ligne peut le faire. Il sera très bien reçu quand il viendra demander de l'aide.</div>
-    </div>
-  </section>
+    <p class="plain"><b>Le produit est déjà sur l'île.</b> La garantie est portée par une société
+    guadeloupéenne, le SAV se fait au Gosier sans retour usine, et il n'y a ni surprise de douane
+    ni trois semaines d'attente. Celui qui préfère l'acheter en ligne peut le faire : il sera très
+    bien reçu quand il viendra demander de l'aide.</p>
+  </div>
+</section>
 
-  <section class="sections" id="hotes">
-    <h2>La série limitée</h2>
-    <p class="lede">Ce n'est pas un argument, c'est un état des stocks.</p>
-    <div class="quote" style="background:var(--rev-soft);border-left-color:var(--rev)">
-      Série limitée pour la Guadeloupe : 197 unités disponibles. 3 déjà parties depuis le lancement.
-      <div class="who" style="color:var(--rev)">Quand c'est parti, c'est parti jusqu'au prochain conteneur.</div>
-    </div>
-  </section>
-
-  <section class="sections">
-    <h2>Le SAV est au Gosier</h2>
+<section>
+  <div class="wrap">
+    <h2>Garantie 2 ans, jouée au Gosier</h2>
     <p class="lede">Les avis que vous lirez en ligne parlent presque tous d'un retour usine en
     métropole. Ici, la machine ne quitte pas l'île.</p>
-    <div class="quote">
-      Un prestataire de proximité, en Guadeloupe, pour vous accompagner. Garantie 2 ans, jouée sur
-      place : pas d'expédition, pas de semaines d'attente.
-      <div class="who">Les modalités exactes (délai, pièces en stock) sont en cours de confirmation.</div>
-    </div>
-  </section>
+    <p class="plain">Un prestataire de proximité vous accompagne, sans expédition ni semaines
+    d'attente. Le produit est conçu pour être réparé au tournevis, avec le meilleur indice de
+    réparabilité de sa catégorie. Les modalités exactes (délai, pièces en stock) sont en cours de
+    confirmation.</p>
+  </div>
+</section>
 
-  <section class="sections">
+<section>
+  <div class="wrap">
     <div class="finance">
       <div>
-        <h2>Moins de 68 € par mois</h2>
+        <h2>Choisissez votre rythme</h2>
         <p class="lede" style="margin-bottom:0">Le prix plein, 679 €, ce n'est pas ce que vous payez
-        d'un coup. Choisissez votre rythme, le montant se calcule tout seul. Paiement en plusieurs fois
-        disponible.</p>
+        d'un coup. Le simulateur calcule tout seul, et la réponse vient vite.</p>
       </div>
       <div class="sim">
-        <div class="big" id="sim-montant">67,90 €<small> / mois</small></div>
+        <div class="montant" id="sim-montant">67,90&nbsp;€<small> / mois</small></div>
         <div class="toggles" id="sim-toggles">
-          <button class="toggle" data-n="4" data-fois="4">4 fois</button>
-          <button class="toggle on" data-n="10" data-fois="10">10 fois</button>
-          <button class="toggle" data-n="12" data-fois="12">12 fois</button>
+          <button class="toggle" data-n="4">4 fois</button>
+          <button class="toggle on" data-n="10">10 fois</button>
+          <button class="toggle" data-n="12">12 fois</button>
         </div>
-        <p style="margin-top:16px;font-size:13px;color:var(--muted)">4 fois : 169,75 €/mois · 10 fois :
-        67,90 €/mois · 12 fois : 56,58 €/mois. Simulateur indicatif.</p>
-        <a class="btn" style="margin-top:16px" href="https://wa.me/590690130260?text=Bonjour%2C%20je%20veux%20commander%20un%20Bob%20avec%20un%20paiement%20en%20plusieurs%20fois.">Commander en plusieurs fois</a>
+        <p class="detail">4 × 169,75 € · 10 × 67,90 € · 12 × 56,58 €. Simulateur indicatif.</p>
+        <a class="btn" style="margin-top:18px" href="https://wa.me/590690130260?text=Bonjour%2C%20je%20veux%20commander%20un%20Bob%20avec%20un%20paiement%20en%20plusieurs%20fois.">Commander en plusieurs fois</a>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <section class="sections">
-    <h2>Les questions qu'on nous pose</h2>
-    <div class="faq">
-      <details>
-        <summary>Est-ce que Bob lave vraiment bien ?</summary>
-        <p>Bob a un indice de réparabilité de 9,3 sur 10, une efficacité de lavage notée A, et plusieurs
-        programmes dont un cycle express de 20 minutes. La meilleure réponse est une démonstration :
-        demandez-la, on vous la fait.</p>
-      </details>
-      <details>
-        <summary>Ça marche vraiment sans eau courante ?</summary>
-        <p>Oui. Le réservoir intégré de 3,9 litres se remplit par l'avant, manuellement. Aucune pression
-        d'eau n'est nécessaire, seule une évacuation suffit. Un raccordement classique reste possible
-        si vous en avez un.</p>
-      </details>
-      <details>
-        <summary>Pourquoi 679 € alors que je le vois moins cher en ligne ?</summary>
-        <p>Parce que vous achetez le produit déjà sur l'île, avec une garantie portée par une société
-        guadeloupéenne, un SAV au Gosier sans retour usine, et aucune surprise de douane. Ce qui est
-        moins cher en ligne n'est pas livré ici avec le même service.</p>
-      </details>
-      <details>
-        <summary>Ça prend combien de place ?</summary>
-        <p>34 cm de large, 49 cm de haut, 49 cm de profondeur. À peine plus grand qu'un micro-ondes, il
-        se pose sur le plan de travail. Les assiettes jusqu'à 29 cm passent.</p>
-      </details>
-      <details>
-        <summary>Et si ça tombe en panne ?</summary>
-        <p>Le SAV est local, en Guadeloupe. Le produit est conçu pour être réparé au tournevis, avec le
-        meilleur indice de réparabilité de sa catégorie. Pas de retour usine.</p>
-      </details>
-    </div>
-  </section>
-
-  <section class="sections">
+<section>
+  <div class="wrap">
     <h2>Ce que disent les clients</h2>
     <p class="lede">Avis d'exemple, écrits pour montrer la forme. Ils seront remplacés par de vrais
     avis de clients de Bob Caraïbes.</p>
@@ -365,9 +380,9 @@
       <div class="tst">
         <span class="tst-badge">Exemple</span>
         <span class="tst-stars">★★★★★</span>
-        <p>« Avant, quand l'eau était coupée, je lavais dans une bassine avec un bidon. Maintenant je
-        remplis le réservoir et je lance : 1,5 litre, c'est tout. Depuis les tours d'eau au Gosier,
-        c'est la machine qui travaille, pas moi. »</p>
+        <p>« Avant, quand l'eau était coupée, je lavais dans une bassine avec un bidon. Maintenant
+        je remplis le réservoir et je lance : 1,5 litre, c'est tout. Depuis les tours d'eau au
+        Gosier, c'est la machine qui travaille, pas moi. »</p>
         <span class="tst-who">Marie, Le Gosier · foyer de 3, tour d'eau</span>
       </div>
       <div class="tst">
@@ -380,41 +395,68 @@
       <div class="tst">
         <span class="tst-badge">Exemple</span>
         <span class="tst-stars">★★★★☆</span>
-        <p>« Mon studio n'avait pas de raccordement, je pensais que le lave-vaisselle, ce n'était pas
-        pour moi. 34 cm, posé sur le plan de travail, et plus jamais une assiette à la main. »</p>
+        <p>« Mon studio n'avait pas de raccordement, je pensais que le lave-vaisselle, ce n'était
+        pas pour moi. 34 cm, posé sur le plan de travail, et plus jamais une assiette à la main. »</p>
         <span class="tst-who">Julien, Pointe-à-Pitre · studio sans plomberie</span>
       </div>
     </div>
-  </section>
-
-  <div class="final">
-    <h2>Commandez votre Bob</h2>
-    <p class="sub">Une conversation WhatsApp, une réponse sur place, et une machine livrée sur l'île.</p>
-    <a class="btn" href="https://wa.me/590690130260?text=Bonjour%2C%20je%20veux%20commander%20un%20Bob%20Cara%C3%AFbes.">Commander mon Bob</a>
   </div>
+</section>
 
-</div>
-
-<footer>
+<section>
   <div class="wrap">
-    <div class="cols">
-      <div>
-        Bob. Caraïbes<br>
-        Lave-vaisselle éco-compact<br>
-        Le Gosier, Guadeloupe
-      </div>
-      <div>
-        WhatsApp : 0690 13 02 60<br>
-        Instagram : @bob_caraibes
-      </div>
-      <div>
-        Bob est une marque de Daan Tech.<br>
-        Page maquette proposée par Synergy-BIM, Ronnie Capra.<br>
-        Mentions légales à compléter à la signature.
-      </div>
+    <h2>Les questions qu'on nous pose</h2>
+    <div class="faq">
+      <details>
+        <summary>Est-ce que Bob lave vraiment bien ?<span class="pm">+</span></summary>
+        <p>Efficacité de lavage notée A, indice de réparabilité de 9,3 sur 10, cycle express de
+        20 minutes. La meilleure réponse est une démonstration : demandez-la, on vous la fait.</p>
+      </details>
+      <details>
+        <summary>Ça marche vraiment sans eau courante ?<span class="pm">+</span></summary>
+        <p>Oui. Le réservoir intégré de 3,9 litres se remplit par l'avant, manuellement. Aucune
+        pression d'eau n'est nécessaire, seule une évacuation suffit. Un raccordement classique
+        reste possible si vous en avez un.</p>
+      </details>
+      <details>
+        <summary>Pourquoi 679 € alors que je le vois moins cher en ligne ?<span class="pm">+</span></summary>
+        <p>Parce que vous achetez le produit déjà sur l'île, avec une garantie portée par une
+        société guadeloupéenne, un SAV au Gosier sans retour usine, et aucune surprise de douane.
+        Ce qui est moins cher en ligne n'est pas livré ici avec le même service.</p>
+      </details>
+      <details>
+        <summary>Ça prend combien de place ?<span class="pm">+</span></summary>
+        <p>34 cm de large, 49 cm de haut, 49 cm de profondeur. À peine plus grand qu'un micro-ondes,
+        posé sur le plan de travail. Les assiettes jusqu'à 29 cm passent.</p>
+      </details>
+      <details>
+        <summary>Et si ça tombe en panne ?<span class="pm">+</span></summary>
+        <p>Le SAV est local, en Guadeloupe. Le produit est conçu pour être réparé au tournevis,
+        avec le meilleur indice de réparabilité de sa catégorie. Pas de retour usine.</p>
+      </details>
     </div>
   </div>
-</footer>
+</section>
+
+<div class="wrap">
+  <div class="final">
+    <h2>Commandez votre Bob</h2>
+    <p class="sub">Une conversation WhatsApp, une réponse sur place, une machine livrée sur
+    l'île.</p>
+    <a class="btn" href="https://wa.me/590690130260?text=Bonjour%2C%20je%20veux%20commander%20un%20Bob%20Cara%C3%AFbes.">Commander mon Bob</a>
+    <p class="fine">67,90 € par mois en 10 fois, ou 679 € comptant. Série limitée : 197 unités.</p>
+  </div>
+</div>
+
+<div class="wrap">
+  <footer>
+    <div class="cols">
+      <div>Bob. Caraïbes<br>Lave-vaisselle éco-compact<br>Le Gosier, Guadeloupe</div>
+      <div>WhatsApp : 0690 13 02 60<br>Instagram : @bob_caraibes</div>
+      <div>Bob est une marque de Daan Tech.<br>Page maquette proposée par Synergy-BIM, Ronnie Capra.<br>Mentions légales à compléter à la signature.</div>
+    </div>
+  </footer>
+</div>
 
 <div class="stickybar">
   <div class="sp">Bob Caraïbes<b>67,90 € / mois</b></div>
@@ -423,16 +465,14 @@
 
 <script>
   (function(){
-    var prix = 679;
     var montants = {4:169.75, 10:67.90, 12:56.58};
     var el = document.getElementById('sim-montant');
-    var toggles = document.getElementById('sim-toggles').querySelectorAll('.toggle');
-    function fmt(v){ return v.toFixed(2).replace('.', ',') + ' €'; }
-    toggles.forEach(function(t){
+    document.querySelectorAll('#sim-toggles .toggle').forEach(function(t){
       t.addEventListener('click', function(){
-        toggles.forEach(function(x){ x.classList.remove('on'); });
+        document.querySelectorAll('#sim-toggles .toggle').forEach(function(x){ x.classList.remove('on'); });
         t.classList.add('on');
-        el.innerHTML = fmt(montants[t.getAttribute('data-n')]) + '<small> / mois</small>';
+        var v = montants[t.getAttribute('data-n')];
+        el.innerHTML = v.toFixed(2).replace('.', ',') + '&nbsp;€<small> / mois</small>';
       });
     });
   })();

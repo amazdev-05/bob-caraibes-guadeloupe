@@ -42,6 +42,14 @@
   .price-row{display:flex;flex-wrap:wrap;align-items:baseline;gap:16px;margin-bottom:24px}
   .price{font-family:var(--font-display);font-size:44px;font-weight:700;line-height:1}
   .price-mois{font-family:var(--font-mono);font-size:15px;color:var(--accent-ink);background:var(--accent-soft);padding:6px 12px;border-radius:4px}
+  .trust{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px;font-family:var(--font-mono);font-size:13px;color:var(--muted)}
+  .trust b{color:var(--ink);font-weight:500}
+  .cmp{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
+  .cmp th,.cmp td{border:1px solid var(--line);padding:12px 14px;text-align:left;vertical-align:top}
+  .cmp th{font-family:var(--font-mono);font-size:12px;color:var(--muted);letter-spacing:.03em;text-transform:uppercase;background:var(--card)}
+  .cmp td:first-child{font-weight:600}
+  .cmp .win{color:var(--accent-ink);font-weight:600}
+  .cmp .lose{color:var(--rev)}
 
   .btn{display:inline-block;background:var(--accent);color:#fff;font-family:var(--font-display);font-size:20px;font-weight:600;letter-spacing:.01em;padding:14px 28px;border-radius:6px;border:none;cursor:pointer;transition:background .15s}
   .btn:hover{background:var(--accent-ink)}
@@ -130,6 +138,12 @@
           <span class="price-mois">moins de 68 € / mois</span>
         </div>
         <a class="btn" href="https://wa.me/590690130260?text=Bonjour%2C%20je%20viens%20de%20la%20page%20Bob%20Cara%C3%AFbes%20et%20je%20voudrais%20en%20savoir%20plus.">Réserver sur WhatsApp</a>
+        <div class="trust">
+          <span>Réparabilité <b>9,3/10</b></span>
+          <span>Fabriqué <b>en France</b></span>
+          <span>SAV <b>au Gosier</b></span>
+          <span>Garantie <b>2 ans</b></span>
+        </div>
       </div>
       <div>
         <img src="img/bob-hero.jpg" alt="Bob, le mini lave-vaisselle éco-compact, posé sur un plan de travail" loading="eager">
@@ -211,6 +225,28 @@
   </section>
 
   <section class="sections">
+    <h2>Le comparatif, honnêtement</h2>
+    <p class="lede">Trois façons d'avoir une vaisselle propre. Où Bob se place vraiment, sans vous
+    mentir sur les deux autres.</p>
+    <table class="cmp">
+      <thead><tr><th></th><th>Bob Caraïbes</th><th>Grand lave-vaisselle</th><th>Mini pas cher en ligne</th></tr></thead>
+      <tbody>
+        <tr><td>Prix</td><td>679 €, ou 68 €/mois</td><td>370 à 550 €</td><td>200 à 440 €</td></tr>
+        <tr><td>Arrivée d'eau</td><td class="win">non nécessaire</td><td class="lose">obligatoire</td><td>non nécessaire</td></tr>
+        <tr><td>Place</td><td class="win">34 cm, sur le plan</td><td class="lose">60 cm, au sol</td><td>42 cm, sur le plan</td></tr>
+        <tr><td>Eau par cycle</td><td class="win">1,5 L</td><td>9 à 12 L</td><td>5 L</td></tr>
+        <tr><td>Capacité</td><td>3 couverts</td><td class="win">12 à 16 couverts</td><td>2 à 4 couverts</td></tr>
+        <tr><td>SAV</td><td class="win">au Gosier, sur place</td><td>retour magasin</td><td class="lose">retour métropole</td></tr>
+        <tr><td>Réparabilité</td><td class="win">9,3/10</td><td>variable</td><td>rarement communiquée</td></tr>
+        <tr><td>Fabrication</td><td class="win">en France</td><td>souvent hors Europe</td><td>Chine</td></tr>
+      </tbody>
+    </table>
+    <p class="lede" style="margin-top:18px">La conclusion est celle de toute la page : si vous avez la
+    plomberie et 60 cm, le grand modèle est plus rationnel. Si vous ne les avez pas, Bob est le seul
+    qui tienne sur votre plan de travail, sans eau courante, avec un SAV sur l'île.</p>
+  </section>
+
+  <section class="sections">
     <h2>Pourquoi c'est plus cher qu'en métropole</h2>
     <p class="lede">Oui, Bob se trouve moins cher en ligne. On ne le cache pas, on vous dit ce que
     vous achetez en plus ici.</p>
@@ -236,8 +272,8 @@
     <p class="lede">Les avis que vous lirez en ligne parlent presque tous d'un retour usine en
     métropole. Ici, la machine ne quitte pas l'île.</p>
     <div class="quote">
-      Un prestataire de proximité, en Guadeloupe, pour vous accompagner. Pas d'expédition, pas de
-      semaines d'attente. La garantie se joue sur place.
+      Un prestataire de proximité, en Guadeloupe, pour vous accompagner. Garantie 2 ans, jouée sur
+      place : pas d'expédition, pas de semaines d'attente.
       <div class="who">Les modalités exactes (délai, pièces en stock) sont en cours de confirmation.</div>
     </div>
   </section>
